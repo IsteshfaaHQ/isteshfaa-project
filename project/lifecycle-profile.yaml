@@ -1,47 +1,39 @@
 schema: isteshfaa.lifecycle-profile/v1alpha1
-profile_id: isteshfaa-p0
-version: 0.1.0-p0
-status: PENDING_HUMAN_REVIEW
 
-project_id: isteshfaa
+profile:
+  id: isteshfaa-p0
+  version: 0.1.0-p0
+  status: PENDING_HUMAN_REVIEW
 
-authority:
-  type: PROJECT_LIFECYCLE_PROFILE_CANDIDATE
-  approval_status: PENDING_HUMAN_REVIEW
-  approval_role: PROJECT_AUTHORITY
-  approval_identity: unresolved
+project: isteshfaa
 
 methodology:
   id: product-engineering-methodology
   version: 0.1.0-p0
-  lifecycle_contract_path: methodology/product-engineering/lifecycle-contract.yaml
-  lifecycle_contract_status: PENDING_WAVE_5
 
-scope:
-  current_phase: foundation
-  current_stage: minimum-foundation
-  target_phase: product-discovery
-  target_stage: discovery
+contract:
+  repository: isteshfaa-cli
+  path: methodology/product-engineering/lifecycle-contract.yaml
+  revision: cce82c9ca49fed2a7d344d678cfd13eda20a2528
 
-enabled_transition_ids:
-  - foundation.minimum-foundation-to-product-discovery.discovery
+enabled_transition: foundation-to-product-discovery
 
-required_gate_ids:
-  - P0-G01-preservation-baseline-verified
-  - P0-G02-authority-baseline-recorded
-  - P0-G03-ownership-baseline-recorded
-  - P0-G04-minimum-foundation-baseline-recorded
-  - P0-G05-constitution-approved
-  - P0-G06-governance-approved
-  - P0-G07-project-manifest-approved
-  - P0-G08-project-state-approved
-  - P0-G09-lifecycle-contract-available
-  - P0-G10-lifecycle-profile-approved
-  - P0-G11-discovery-capture-policy-approved
-  - P0-G12-agent-instructions-approved
-  - P0-G13-recovery-risk-resolved-or-accepted
-  - P0-G14-decision-migration-fidelity-approved
-  - P0-G15-project-authority-transition-approved
+enabled_gates:
+  - P0-G01
+  - P0-G02
+  - P0-G03
+  - P0-G04
+  - P0-G05
+  - P0-G06
+  - P0-G07
+  - P0-G08
+  - P0-G09
+  - P0-G10
+  - P0-G11
+  - P0-G12
+  - P0-G13
+  - P0-G14
+  - P0-G15
 
 project_constraints:
   product_discovery_requires_explicit_human_transition_approval: true
@@ -51,3 +43,11 @@ project_constraints:
   cli_automation_required_for_p0: false
 
 extensions: []
+human_approval_required: true
+
+decision_ref: decisions/B3-P0-FOUNDATION-BASELINE.md
+
+approved_by:
+  role: PROJECT_AUTHORITY
+  identity: unresolved
+  status: PENDING_HUMAN_REVIEW

@@ -15,6 +15,8 @@ Before project-control work, read:
 5. the applicable records in `decisions/`
 6. `recovery/PRE_FOUNDATION_BASELINE.md` when work could affect preserved CLI/docs state
 
+Then read the applicable repository-local instructions at `../isteshfaa-cli/AGENTS.md` or `../isteshfaa-docs/AGENTS.md` before changing that repository.
+
 ## Authority and approval
 
 - Refer to human authority by approved role. Concrete identities remain `unresolved` until explicitly assigned.
@@ -37,5 +39,4 @@ Before project-control work, read:
 
 ## Tooling
 
-Prefer targeted reads and RTK for supported high-volume inspection when compression retains required evidence. Fall back immediately to raw commands when exact output is required or compression is incomplete.
-
+At the start of a shell-working session, distinguish `RTK_INSTALLED`, `RTK_COMMAND_EXECUTION_WORKING`, and `RTK_METRICS_WORKING`; a metrics failure does not prove command compression is unavailable. Prefer targeted reads and RTK for supported high-volume inspection when compression retains required evidence. Fall back immediately to raw commands when exact output is required or compression is incomplete or ambiguous. Correctness, reproducibility, and evidence always override token savings.

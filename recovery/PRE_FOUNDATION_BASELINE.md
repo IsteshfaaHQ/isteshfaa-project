@@ -35,12 +35,15 @@ The package contains Git bundles, meaningful working-tree snapshots, workspace a
 ## Continuity risk
 
 - Independent off-machine backup verified: **NO**
-- Residual risk explicitly accepted by `PROJECT_AUTHORITY`: **NO**
+- Off-machine backup status: **PENDING**
+- Residual risk explicitly accepted by `PROJECT_AUTHORITY`: **YES — TEMPORARY_EXPLICIT_RISK_ACCEPTANCE**
 - Concrete Project Authority identity: `unresolved`
-- Risk status: `OPEN_UNRESOLVED`
+- Risk status: `ACCEPTED_OPEN_RISK`
 - Project State risk ID: `RECOVERY-SINGLE-DEVICE`
 
-Under approved B3-D17, creation of this isolated project repository does not mutate preserved CLI/docs state. Any future mutation of those repositories remains blocked until an independent off-machine backup is verified or `PROJECT_AUTHORITY` explicitly accepts the residual single-device continuity risk.
+The acceptance was explicitly authorized on 2026-08-14 for the remaining P0 construction only. It does not resolve the risk, remove the need for an independent off-machine backup, authorize destructive operations or cleanup, or permit deletion of recovery evidence.
+
+Under approved B3-D17, the explicit temporary acceptance permitted only the authorized P0 mutations. Any other future mutation must be independently authorized; the continuity risk remains visible until an off-machine backup is verified.
 
 ## Restoration
 

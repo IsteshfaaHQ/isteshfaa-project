@@ -1,16 +1,20 @@
 ---
 document_id: ISTESHFAA-MASTER-CONSTITUTION
-authority_type: AUTHORITATIVE_POLICY_CANDIDATE
-approval_status: PENDING_HUMAN_REVIEW
+logical_owner: ISTESHFAA_PROJECT_GOVERNANCE
+physical_owner: isteshfaa-project
+authority_type: AUTHORITATIVE_POLICY
+approval_status: HUMAN_APPROVED
 approval_authority_role: PROJECT_AUTHORITY
 approval_authority_identity: unresolved
+approval_date: 2026-08-14
+approval_source: PROJECT_AUTHORITY_ACCELERATED_P0_AUTHORIZATION
 ---
 
 # Isteshfaa Master Constitution
 
 ## Purpose and status
 
-This document is the proposed highest project-level policy for durable, non-negotiable principles, authority boundaries, governance invariants, and foundational constraints. It becomes authoritative only after explicit human approval by the `PROJECT_AUTHORITY` role.
+This document is the highest project-level policy for durable, non-negotiable principles, authority boundaries, governance invariants, and foundational constraints. It is authoritative through explicit human approval by the `PROJECT_AUTHORITY` role.
 
 It must not contain detailed business requirements, operational state, task tracking, complete architecture inventories, or implementation details. More specific approved governance and domain policies operate beneath it within their defined scopes.
 
@@ -29,8 +33,10 @@ It must not contain detailed business requirements, operational state, task trac
 11. Only artifacts explicitly designated `GENERATED` or `DERIVED` inherit authority from their canonical inputs.
 12. Audit and recovery artifacts carry temporal evidentiary authority, not product or policy authority.
 13. Secrets must remain outside versioned repositories.
-14. Project Discovery may begin only after required gates pass and a human `PROJECT_AUTHORITY` approves the transition.
+14. Product Discovery may begin only after required gates pass and a human `PROJECT_AUTHORITY` approves the transition.
+15. Authority conflicts, contradictory evidence, and specification/implementation drift must remain explicit; they may not be resolved silently.
+16. Recovery and audit evidence must be preserved until an explicitly authorized retention or retirement decision permits otherwise.
 
 ## Change control
 
-Changes to approved constitutional policy require an explicit, reviewable human decision. Until this document is approved, it remains a construction candidate and does not supersede the approved B1/B2/B3 conceptual decision records.
+Changes to approved constitutional policy require an explicit, reviewable human decision. Scoped policies operate beneath this Constitution and may not override it.

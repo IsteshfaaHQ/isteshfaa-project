@@ -1,18 +1,22 @@
 ---
 decision_family: B1
 title: Source-of-Truth Model
-source_classification: TEMPORARY_DURABLE_MIGRATION_SOURCE
+source_classification: HISTORICAL_MIGRATION_EVIDENCE
 source_path: workspace/FOUNDATION_DECISIONS_PENDING.md
 source_sha256: 8057732316a707cd3950bd8abaaba38d0c243c1ef5a96de5c0f928969d7eea90
-migration_status: MIGRATED_PENDING_HUMAN_FIDELITY_REVIEW
+migration_status: HUMAN_FIDELITY_APPROVED_CANONICAL
+authority_type: AUTHORITATIVE_DECISION
+approval_status: HUMAN_APPROVED
 baseline_status: HUMAN-APPROVED CONCEPTUAL BASELINE
 approval_authority_role: PROJECT_AUTHORITY
 approval_authority_identity: unresolved
+approval_date: 2026-08-14
+approval_source: PROJECT_AUTHORITY_ACCELERATED_P0_AUTHORIZATION
 ---
 
 # B1 — Source-of-Truth Model
 
-The following decision rows are migrated verbatim from the verified temporary migration source. They become canonical for the B1 family only after human fidelity review. No wording has been reconstructed, improved, merged, renamed, or redesigned.
+The following decision rows were migrated verbatim from the verified temporary migration source and are the canonical authority for the B1 family after human fidelity approval. No wording was reconstructed, improved, merged, renamed, or redesigned.
 
 | Decision | Human-approved conceptual decision |
 |---|---|

@@ -1,16 +1,22 @@
 ---
 document_id: ISTESHFAA-P0-DISCOVERY-CAPTURE-POLICY
-authority_type: AUTHORITATIVE_POLICY_CANDIDATE
-approval_status: PENDING_HUMAN_REVIEW
-approval_authority_role: PROJECT_AUTHORITY
+logical_owner: ISTESHFAA_PRODUCT_AND_PROJECT_GOVERNANCE
+physical_owner: isteshfaa-project
+authority_type: AUTHORITATIVE_POLICY
+approval_status: HUMAN_APPROVED
+approval_authority_roles:
+  - PROJECT_AUTHORITY
+  - PRODUCT_AUTHORITY
 approval_authority_identity: unresolved
+approval_date: 2026-08-14
+approval_source: HUMAN_ACCELERATED_P0_AUTHORIZATION
 ---
 
 # P0 Discovery Capture Policy
 
 ## Purpose and activation
 
-This candidate policy defines the minimum provenance and maturity controls required to capture Product Discovery knowledge safely before the full Knowledge Model and Document Taxonomy are approved. It does not start Product Discovery. It becomes effective only after human approval and an approved Project State transition.
+This policy defines the minimum provenance and maturity controls required to capture Product Discovery knowledge safely before the full Knowledge Model and Document Taxonomy are approved. It does not start Product Discovery and becomes operational only after an approved Project State transition.
 
 ## Capture rules
 
@@ -22,6 +28,7 @@ This candidate policy defines the minimum provenance and maturity controls requi
 6. Existing documentation taxonomy and scaffolds remain preserved during P0. This policy does not decide the future Document Taxonomy.
 7. B1 does not decide whether BRD, SRS, User Stories, Use Cases, BPMN, API specifications, or similar artifacts are canonical authored knowledge, structured collections, partially generated outputs, or derived presentations.
 8. Only artifacts explicitly designated `GENERATED` or `DERIVED` inherit authority from canonical inputs.
+9. Assumptions must be labeled as assumptions with their source, confidence, and validation need; open questions must remain questions until resolved by the applicable authority.
 
 ## Minimum capture metadata
 
@@ -39,7 +46,9 @@ Until a later Knowledge Model supersedes this minimum, a discovery item should r
 
 ## Ownership boundary
 
-Isteshfaa-specific product, business, and domain knowledge belongs in `isteshfaa-docs`. Project State, project governance, and project-scoped decisions belong in `isteshfaa-project`. Reusable implementation and automation belong in `isteshfaa-cli`. This policy does not authorize mutation of either existing repository during Waves 1–4.
+Isteshfaa-specific product, business, and domain knowledge belongs in `isteshfaa-docs`. Project State, project governance, and project-scoped decisions belong in `isteshfaa-project`. Reusable implementation and automation belong in `isteshfaa-cli`. This policy does not itself authorize repository mutation.
+
+Safe initial capture uses the applicable existing area under `isteshfaa-docs/docs/`, including Product Strategy, Business Analysis, or Requirements according to the evidence being captured. When placement is uncertain, keep the item explicitly provisional and request a Product Authority decision; do not invent a new taxonomy or duplicate the item across areas.
 
 ## Prohibited elevation
 
