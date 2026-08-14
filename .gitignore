@@ -1,0 +1,22 @@
+# Local editor and operating-system state
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local environments, caches, and generated diagnostics
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+
+# Local-only project-control material
+local/
+secrets/
+tmp/
+
