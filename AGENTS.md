@@ -8,14 +8,15 @@ This repository is the thin Project Control Plane. It does not own Isteshfaa pro
 
 Before project-control work, read:
 
-1. `foundation/MASTER_CONSTITUTION.md`
-2. `foundation/GOVERNANCE_MODEL.md`
-3. `project/manifest.yaml`
-4. `project/state.yaml`
-5. the applicable records in `decisions/`
-6. `recovery/PRE_FOUNDATION_BASELINE.md` when work could affect preserved CLI/docs state
+1. `project/state.yaml`
+2. `project/manifest.yaml`
+3. the applicable record in `decisions/` when the task reaches that decision boundary
+4. the applicable policy in `foundation/` when the task requires that policy
+5. `recovery/PRE_FOUNDATION_BASELINE.md` when work could affect preserved CLI/docs state
 
 Then read the applicable repository-local instructions at `../isteshfaa-cli/AGENTS.md` or `../isteshfaa-docs/AGENTS.md` before changing that repository.
+
+Do not load the full current-state audit, the complete B0 recovery package, every decision record, or entire CLI/docs trees by default. Treat them as historical or scoped evidence and read them only when the active task requires them.
 
 ## Authority and approval
 

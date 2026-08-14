@@ -1,7 +1,7 @@
 schema: isteshfaa.project-state/v1alpha1
 state_id: isteshfaa-project-state
 project: isteshfaa
-revision: 2
+revision: 3
 status: ACTIVE_FOUNDATION_NOT_READY
 updated_at: "2026-08-14"
 
@@ -49,7 +49,7 @@ construction:
     cli_c01: cce82c9ca49fed2a7d344d678cfd13eda20a2528
     cli_c02: 5fbdf6c8929d7abf03ce8a199d2be458cffeb0a6
     docs_c01: c1516ccc82569995950c9879ae005f0211e48578
-    project_p05: CURRENT_WAVE_7_COMMIT
+    project_p05: a7bd1cd7fc1f8ae4bc81ada4c5b2dc3190d04449
 
 p0_foundation:
   status: NOT_READY_HUMAN_REVIEW_REQUIRED
@@ -148,7 +148,29 @@ baselines:
     - decisions/B3-P0-FOUNDATION-BASELINE.md
   knowledge: null
 
-next_action: Obtain explicit Project and Methodology Authority review for P0-G05 through P0-G08; then reevaluate readiness before requesting P0-G15.
+foundation_baselines:
+  b0: COMPLETE
+  b1: HUMAN_APPROVED_CANONICAL
+  b2: HUMAN_APPROVED_CANONICAL
+  b3: HUMAN_APPROVED_CANONICAL
+
+next_task:
+  name: P0 HUMAN GATE CLOSURE
+  ordered_actions:
+    - Review P0-G05 — Project Manifest.
+    - Review P0-G06 — Lifecycle Contract.
+    - Review P0-G07 — Normative Methodology Guidance.
+    - Review P0-G08 — Isteshfaa Lifecycle Profile.
+    - Re-evaluate P0-G01 through P0-G14.
+    - Determine whether the P0 Foundation is READY.
+    - Only after readiness, separately request P0-G15 from PROJECT_AUTHORITY.
+  prohibited_until_approved:
+    - Product Discovery
+    - P0-G15 transition
+    - cleanup
+    - new implementation
+
+next_action: Start P0 HUMAN GATE CLOSURE with P0-G05; do not request P0-G15 until P0 readiness is established.
 
 transition:
   id: foundation-to-product-discovery
