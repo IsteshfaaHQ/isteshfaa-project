@@ -1,0 +1,77 @@
+schema: isteshfaa.project-state/v1alpha1
+state_id: isteshfaa-project-state
+revision: 1
+status: PENDING_HUMAN_REVIEW
+updated_at: "2026-08-14"
+
+project:
+  id: isteshfaa
+  manifest: project/manifest.yaml
+
+authority:
+  type: PROJECT_STATE_AUTHORITY_CANDIDATE
+  approval_status: PENDING_HUMAN_REVIEW
+  approval_role: PROJECT_AUTHORITY
+  approval_identity: unresolved
+  updated_by_role: CONSTRUCTION_AGENT
+
+methodology:
+  id: product-engineering-methodology
+  version: 0.1.0-p0
+  lifecycle_contract_status: PENDING_WAVE_5
+
+lifecycle_profile:
+  id: isteshfaa-p0
+  version: 0.1.0-p0
+  path: project/lifecycle-profile.yaml
+
+lifecycle_position:
+  phase: foundation
+  stage: minimum-foundation
+  product_discovery: NOT_STARTED
+  transition_status: NOT_REQUESTED
+  transition_approval_role: PROJECT_AUTHORITY
+  transition_approval_identity: unresolved
+
+current_objective: Complete and human-review the minimum P0 Foundation before Product Discovery.
+
+completed_foundation_decisions:
+  - B1
+  - B2
+  - B3
+
+construction:
+  authorized_waves:
+    - wave-1
+    - wave-2
+    - wave-3
+    - wave-4
+  wave_5: NOT_AUTHORIZED
+
+blockers:
+  - id: P0-BLOCK-001
+    status: OPEN
+    description: The machine-enforceable methodology lifecycle contract is deferred to Wave 5, which is not authorized.
+  - id: P0-BLOCK-002
+    status: OPEN
+    description: P0 policy, decision migration fidelity, manifest, state, and profile require human review.
+  - id: P0-BLOCK-003
+    status: OPEN
+    description: The B0 recovery package has no verified independent off-machine backup and no explicit residual-risk acceptance.
+
+risks:
+  - id: RECOVERY-SINGLE-DEVICE
+    status: OPEN_UNRESOLVED
+    description: The verified B0 recovery package remains subject to single-device continuity risk.
+    resolution_options:
+      - verify-independent-off-machine-backup
+      - explicit-project-authority-risk-acceptance
+    risk_acceptance: null
+
+knowledge_baseline:
+  status: NOT_ESTABLISHED
+  master_context_status: PROVISIONAL_RECOVERY_CONTEXT
+
+next_action:
+  description: Obtain human fidelity and policy review for Waves 1-4; do not begin Wave 5 without separate authorization.
+  requires_human_authorization: true
