@@ -12,8 +12,8 @@ repositories:
   - id: isteshfaa-project
     role: project_control
     checkout: isteshfaa-project
-    remote: null
-    remote_status: not_configured
+    remote: git@github.com:IsteshfaaHQ/isteshfaa-project.git
+    remote_status: configured
   - id: isteshfaa-docs
     role: product_knowledge
     checkout: isteshfaa-docs
