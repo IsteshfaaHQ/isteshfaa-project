@@ -9,11 +9,15 @@ Repository boundaries:
 - `isteshfaa-cli`: reusable Product Engineering implementation, automation, validation, and interfaces.
 - Product Engineering Methodology: a logically independent reusable operating model, even if some methodology resources are initially co-located with the CLI.
 
-The workspace root remains a non-Git checkout container. This repository has no remote during P0 construction.
+The workspace root remains a non-Git checkout container. The project-control remote is [IsteshfaaHQ/isteshfaa-project](https://github.com/IsteshfaaHQ/isteshfaa-project).
 
 ## P0 status
 
-The repository is being constructed as the minimum P0 Foundation. Product Discovery is **NOT STARTED**. The authoritative machine-readable current position will be recorded in `project/state.yaml`; this README is only an orientation view.
+The repository contains the minimum P0 Foundation artifacts. The authoritative machine-readable position is recorded in `project/state.yaml`, which currently retains `foundation / minimum-foundation` and `Product Discovery: NOT_STARTED` while later repository evidence is reconciled. This README is an orientation view and does not independently approve a lifecycle transition.
+
+The November 28 publication, recovery verification, and remaining state-reconciliation work are recorded in [CS-2026-11-28-RESUME](changesets/CS-2026-11-28-RESUME.md).
+
+Current coordination task: [OPS-01 — reconcile project-state evidence](https://github.com/IsteshfaaHQ/isteshfaa-project/issues/1).
 
 ## Read order
 
@@ -27,4 +31,3 @@ The repository is being constructed as the minimum P0 Foundation. Product Discov
 8. `recovery/PRE_FOUNDATION_BASELINE.md`
 
 Construction evidence is recorded in `construction/P0_CONSTRUCTION_RECORD.md`.
-
