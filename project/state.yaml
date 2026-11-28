@@ -1,7 +1,7 @@
 schema: isteshfaa.project-state/v1alpha1
 state_id: isteshfaa-project-state
 project: isteshfaa
-revision: 5
+revision: 6
 status: ACTIVE_FOUNDATION_NOT_READY
 updated_at: "2026-11-28"
 
@@ -25,22 +25,30 @@ lifecycle:
   product_discovery: NOT_STARTED
 
 work_authorization:
-  id: WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION
+  id: WD-2026-11-28-FULL-SCOPE-DISCOVERY
   status: ACTIVE_FOR_STATED_SCOPE
-  record: decisions/WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION.md
+  record: decisions/WD-2026-11-28-FULL-SCOPE-DISCOVERY.md
   effective_date: "2026-11-28"
   source: EXPLICIT_CURRENT_USER_DIRECTION
   evidence_basis: PUBLISHED_REPOSITORY_MATERIAL
   scopes:
     business_analysis:
       repository: isteshfaa-docs
-      activity: prepare_analyze_review_and_iterate_business_analysis_drafts
+      activity: map_full_product_scope_then_progressively_analyze_and_continuously_capture_drafts
       new_knowledge_maturity: DRAFT_OR_PROVISIONAL
     tooling:
       repository: isteshfaa-cli
-      issue: https://github.com/IsteshfaaHQ/isteshfaa-cli/issues/3
-      activity: specify_fix_and_test_the_existing_constructor_resolution_contract
+      activity: audit_actual_capability_and_draft_topic_context_gateway_approach
+      implementation: NOT_AUTHORIZED_BY_THIS_DIRECTION
   historical_gap_blocks_this_scope: false
+
+completed_work:
+  - issue: https://github.com/IsteshfaaHQ/isteshfaa-cli/issues/3
+    status: COMPLETED
+    completed_date: "2026-11-28"
+    evidence:
+      pull_request: https://github.com/IsteshfaaHQ/isteshfaa-cli/pull/7
+      merge_revision: 11c75e45a25265295b7c51d2318f022d69aa1e82
 
 historical_reconciliation:
   status: OPEN_NONBLOCKING_FOR_CURRENT_AUTHORIZED_SCOPE
@@ -51,7 +59,7 @@ historical_reconciliation:
     required_before_current_work: false
   disposition: Use published material for the current work; preserve the historical discrepancy without reconstructing missing approvals or revisions.
 
-objective: Continue draft business analysis and the scoped existing CLI task from published material under the current user direction.
+objective: Continue full-product discovery and analysis with continuous private documentation; audit existing tooling and draft its topic-context approach.
 
 completed_decisions:
   - decisions/B1-AUTHORITY-BASELINE.md
@@ -189,24 +197,26 @@ foundation_baselines:
   b3: HUMAN_APPROVED_CANONICAL
 
 next_task:
-  name: PUBLISHED BASELINE CONTINUATION
-  authorization_ref: decisions/WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION.md
+  name: FULL PRODUCT DISCOVERY AND CONTINUOUS DRAFT CAPTURE
+  authorization_ref: decisions/WD-2026-11-28-FULL-SCOPE-DISCOVERY.md
   ordered_actions:
-    - Prepare and review the next traceable business-analysis draft in the private documentation repository using published approved product sources.
-    - Distinguish existing approved knowledge from proposed analysis, assumptions, open questions, and decisions requiring later review.
-    - Specify, implement, and behaviorally test the scoped existing CLI constructor-resolution task in issue 3.
+    - Map the full intended product scope before progressively deepening individual areas; keep analysis coverage separate from delivery prioritization.
+    - Continuously capture traceable drafts in private documentation, distinguishing approved knowledge, evidence, proposals, assumptions, and open decisions.
+    - Analyze shared and context-specific processes, relationships, rules, and information needs without selecting implementation technology.
+    - Audit the CLI's actual capability and draft a topic-context approach that distinguishes advisory context, validation, and enforcement; do not start new implementation.
     - Update the repository issues and the organization Project with actual work status and evidence.
     - Retain historical reconciliation separately without making unprovided local history a prerequisite for this authorized scope.
   prohibited_until_approved:
     - Formal lifecycle transitions or phase-readiness assertions without the applicable recorded decision.
     - Elevating new product knowledge from draft or provisional status without explicit approval.
-    - Product implementation or unrelated tooling outside the current work authorization.
+    - Product implementation or new tooling implementation under this analysis-only direction.
     - Cleanup or alteration of preserved recovery evidence.
 
-next_action: Execute the scoped draft-analysis and existing-tooling work recorded in decisions/WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION.md; use the published baseline and keep the historical gap nonblocking for this scope.
+next_action: Execute the full-product analysis, continuous private capture, and tooling-audit scope recorded in decisions/WD-2026-11-28-FULL-SCOPE-DISCOVERY.md; retain the historical gap as nonblocking for this scope.
 
 transition:
   id: foundation-to-product-discovery
   status: not_requested
   approved_by: null
   approved_at: null
+
