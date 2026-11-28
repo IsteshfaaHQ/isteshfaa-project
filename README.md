@@ -19,11 +19,13 @@ The November 28 publication, recovery verification, and remaining state-reconcil
 
 ## Current authorized work
 
-The [current user work direction](decisions/WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION.md) authorizes preparation and review of private business-analysis drafts and the scoped [existing CLI task](https://github.com/IsteshfaaHQ/isteshfaa-cli/issues/3), using material already published in the organization.
+The [current user work direction](decisions/WD-2026-11-28-FULL-SCOPE-DISCOVERY.md) authorizes full-product discovery and analysis with continuous capture in private documentation. Start with broad coverage, then deepen individual areas progressively; an initial example or delivery stage does not limit the analysis scope.
 
-The owner reported that a local copy exists and directed the current work to proceed from the published baseline. [OPS-01](https://github.com/IsteshfaaHQ/isteshfaa-project/issues/1) retains the historical evidence gap; it does not block this authorized scope or require the local copy before work can proceed.
+Current tooling work is an audit of actual CLI capability and a draft topic-context approach. It does not authorize new implementation. The previously authorized [CLI issue #3](https://github.com/IsteshfaaHQ/isteshfaa-cli/issues/3) is completed through [CLI PR #7](https://github.com/IsteshfaaHQ/isteshfaa-cli/pull/7); the [earlier work direction](decisions/WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION.md) remains part of the work history.
 
-New analysis remains draft or provisional until separately approved. The formal lifecycle record, selected methodology, and existing approval records retain their current values; current work authorization is recorded separately in `project/state.yaml`.
+The owner reported that a local copy exists and directed the current work to proceed from published material. [OPS-01](https://github.com/IsteshfaaHQ/isteshfaa-project/issues/1) retains the historical evidence gap; it does not block this authorized scope or require the local copy before work can proceed. No further generic permission is needed to prepare the authorized drafts.
+
+New analysis remains draft or provisional until separately approved. The formal lifecycle record, selected methodology, and existing approval records retain their current values; current work authorization is recorded separately in `project/state.yaml` revision 6.
 
 ## Read order
 
