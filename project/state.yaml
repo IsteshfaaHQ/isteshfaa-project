@@ -1,14 +1,14 @@
 schema: isteshfaa.project-state/v1alpha1
 state_id: isteshfaa-project-state
 project: isteshfaa
-revision: 3
+revision: 4
 status: ACTIVE_FOUNDATION_NOT_READY
-updated_at: "2026-08-14"
+updated_at: "2026-11-28"
 
 updated_by:
   role: CONSTRUCTION_AGENT
   identity: unresolved
-  authority: PROJECT_AUTHORITY_DIRECTED_RECONCILIATION
+  authority: USER_DIRECTED_FACTUAL_RECONCILIATION
 
 methodology:
   id: product-engineering-methodology
@@ -24,7 +24,7 @@ lifecycle:
   stage: minimum-foundation
   product_discovery: NOT_STARTED
 
-objective: Complete human review of the remaining blocked P0 gates before requesting the Product Discovery transition.
+objective: Reconcile published repository evidence with canonical project-control records before determining the next lifecycle action.
 
 completed_decisions:
   - decisions/B1-AUTHORITY-BASELINE.md
@@ -91,7 +91,7 @@ p0_foundation:
       evidence: foundation/DISCOVERY_CAPTURE_POLICY.md
     - id: P0-G12
       result: passed
-      evidence: RECOVERY-SINGLE-DEVICE remains explicit as ACCEPTED_OPEN_RISK
+      evidence: RECOVERY-SINGLE-DEVICE history is retained; independent off-machine verification is recorded in recovery/PRE_FOUNDATION_BASELINE.md#verification-2026-11-28
     - id: P0-G13
       result: passed
       evidence: PROJECT_AUTHORITY TEMPORARY_EXPLICIT_RISK_ACCEPTANCE dated 2026-08-14
@@ -121,9 +121,9 @@ blockers:
 
 risks:
   - id: RECOVERY-SINGLE-DEVICE
-    status: ACCEPTED_OPEN_RISK
-    summary: The verified B0 recovery package still lacks an independent off-machine copy.
-    off_machine_backup: PENDING
+    status: RESOLVED
+    summary: The B0 recovery package has an independently verified off-machine GitHub copy.
+    off_machine_backup: VERIFIED
     decision_ref: recovery/PRE_FOUNDATION_BASELINE.md#continuity-risk
     acceptance:
       type: TEMPORARY_EXPLICIT_RISK_ACCEPTANCE
@@ -131,13 +131,20 @@ risks:
       identity: unresolved
       date: "2026-08-14"
       scope: remaining-p0-construction-only
+    resolution:
+      type: INDEPENDENT_OFF_MACHINE_VERIFICATION
+      date: "2026-11-28"
+      evidence: recovery/PRE_FOUNDATION_BASELINE.md#verification-2026-11-28
+      repository: isteshfaa-continuity-snapshot
+      revision: ce59e8b1b86c607a1a8fd0016e4fee9df4718e36
+      path: b0-recovery-package
+      scope: pre-foundation-2026-08-14
 
 open_decisions:
   - Assign concrete human identities to approved authority roles.
   - Approve or revise the Project Manifest.
   - Approve or revise the minimum methodology guidance and lifecycle contract.
   - Approve or revise the Isteshfaa lifecycle profile.
-  - Select and verify an independent off-machine recovery destination.
   - Decide whether to approve the Foundation-to-Product-Discovery transition after readiness.
 
 baselines:
@@ -155,8 +162,12 @@ foundation_baselines:
   b3: HUMAN_APPROVED_CANONICAL
 
 next_task:
-  name: P0 HUMAN GATE CLOSURE
+  name: PROJECT STATE RECONCILIATION
   ordered_actions:
+    - Compare the newly published repository evidence with canonical project-control records.
+    - Locate referenced historical project approvals, profile versions, and transition records.
+    - Record recovered evidence or an explicit unresolved discrepancy without reconstructing missing state revisions.
+    - Use recovered approvals where proven; otherwise retain the current gate-closure sequence below.
     - Review P0-G05 — Project Manifest.
     - Review P0-G06 — Lifecycle Contract.
     - Review P0-G07 — Normative Methodology Guidance.
@@ -170,7 +181,7 @@ next_task:
     - cleanup
     - new implementation
 
-next_action: Start P0 HUMAN GATE CLOSURE with P0-G05; do not request P0-G15 until P0 readiness is established.
+next_action: Complete the project-state reconciliation recorded in changesets/CS-2026-11-28-RESUME.md; preserve current lifecycle and approval boundaries until the required evidence or decision is recorded.
 
 transition:
   id: foundation-to-product-discovery

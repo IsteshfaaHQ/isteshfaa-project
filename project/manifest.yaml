@@ -2,7 +2,7 @@ schema: isteshfaa.project-manifest/v1alpha1
 manifest_id: isteshfaa-project-manifest
 version: 0.1.0-p0
 status: PENDING_HUMAN_REVIEW
-updated_at: "2026-08-14"
+updated_at: "2026-11-28"
 
 project:
   id: isteshfaa
@@ -73,8 +73,15 @@ cli:
 recovery:
   id: pre-foundation-2026-08-14
   reference: recovery/PRE_FOUNDATION_BASELINE.md
-  off_machine_backup: PENDING
-  continuity_risk: ACCEPTED_OPEN_RISK
+  off_machine_backup: VERIFIED
+  continuity_risk: RESOLVED
+  verification_date: "2026-11-28"
+  verification_ref: recovery/PRE_FOUNDATION_BASELINE.md#verification-2026-11-28
+  snapshot:
+    repository: isteshfaa-continuity-snapshot
+    revision: ce59e8b1b86c607a1a8fd0016e4fee9df4718e36
+    path: b0-recovery-package
+    classification: NON_CANONICAL_CONTINUITY_SNAPSHOT
 
 approved_by:
   role: PROJECT_AUTHORITY
