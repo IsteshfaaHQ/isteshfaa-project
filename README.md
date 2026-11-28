@@ -17,7 +17,13 @@ The repository contains the minimum P0 Foundation artifacts. The authoritative m
 
 The November 28 publication, recovery verification, and remaining state-reconciliation work are recorded in [CS-2026-11-28-RESUME](changesets/CS-2026-11-28-RESUME.md).
 
-Current coordination task: [OPS-01 — reconcile project-state evidence](https://github.com/IsteshfaaHQ/isteshfaa-project/issues/1).
+## Current authorized work
+
+The [current user work direction](decisions/WD-2026-11-28-PUBLISHED-BASELINE-CONTINUATION.md) authorizes preparation and review of private business-analysis drafts and the scoped [existing CLI task](https://github.com/IsteshfaaHQ/isteshfaa-cli/issues/3), using material already published in the organization.
+
+The owner reported that a local copy exists and directed the current work to proceed from the published baseline. [OPS-01](https://github.com/IsteshfaaHQ/isteshfaa-project/issues/1) retains the historical evidence gap; it does not block this authorized scope or require the local copy before work can proceed.
+
+New analysis remains draft or provisional until separately approved. The formal lifecycle record, selected methodology, and existing approval records retain their current values; current work authorization is recorded separately in `project/state.yaml`.
 
 ## Read order
 
