@@ -2,21 +2,36 @@ schema: isteshfaa.lifecycle-profile/v1alpha1
 
 profile:
   id: isteshfaa-p0
-  version: 0.1.0-p0
-  status: PENDING_HUMAN_REVIEW
+  version: 0.2.0
+  status: HUMAN_APPROVED
 
 project: isteshfaa
 
 methodology:
   id: product-engineering-methodology
-  version: 0.1.0-p0
+  version: 0.2.0
 
 contract:
   repository: isteshfaa-cli
   path: methodology/product-engineering/lifecycle-contract.yaml
-  revision: cce82c9ca49fed2a7d344d678cfd13eda20a2528
+  revision: ba61ea36056415c837969f6ad07b1089972d11ea
 
-enabled_transition: foundation-to-product-discovery
+enabled_transitions:
+  - foundation-to-product-discovery
+  - product-discovery-to-product-definition
+
+enabled_gates_product_definition:
+  - PD-G01
+  - PD-G02
+  - PD-G03
+  - PD-G04
+  - PD-G05
+  - PD-G06
+  - PD-G07
+  - PD-G08
+  - PD-G09
+  - PD-G10
+  - PD-G11
 
 enabled_gates:
   - P0-G01
@@ -49,5 +64,7 @@ decision_ref: decisions/B3-P0-FOUNDATION-BASELINE.md
 
 approved_by:
   role: PROJECT_AUTHORITY
-  identity: unresolved
-  status: PENDING_HUMAN_REVIEW
+  identity: "GitHub @abdo-taher (project owner)"
+  status: HUMAN_APPROVED
+  date: "2026-12-10"
+  record: decisions/PD-2026-12-10-GATES-TRANSITIONS-AND-A1-IMPLEMENTATION.md

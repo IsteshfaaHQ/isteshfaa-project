@@ -11,7 +11,11 @@ Repository boundaries:
 
 The workspace root remains a non-Git checkout container. The project-control remote is [IsteshfaaHQ/isteshfaa-project](https://github.com/IsteshfaaHQ/isteshfaa-project).
 
-## P0 status
+## Status update 2026-12-10
+
+P0 Foundation **passed**. Both defined transitions are approved: the project is now in `product-definition / requirements-definition`, Project State revision 8. A1 implementation is authorized as a governed exception in [WD-2026-12-10-A1-IMPLEMENTATION](decisions/WD-2026-12-10-A1-IMPLEMENTATION.md), on a Laravel + Flutter stack with one repository per layer. See [PD-2026-12-10](decisions/PD-2026-12-10-GATES-TRANSITIONS-AND-A1-IMPLEMENTATION.md).
+
+## P0 status (historical)
 
 The repository contains the minimum P0 Foundation artifacts. The authoritative machine-readable position is recorded in `project/state.yaml`, which currently retains `foundation / minimum-foundation` and `Product Discovery: NOT_STARTED` while later repository evidence is reconciled. This README is an orientation view and does not independently approve a lifecycle transition.
 
