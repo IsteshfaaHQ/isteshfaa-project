@@ -217,20 +217,16 @@ foundation_baselines:
   b3: HUMAN_APPROVED_CANONICAL
 
 next_task:
-  name: FULL PRODUCT DISCOVERY AND CONTINUOUS DRAFT CAPTURE
-  authorization_ref: decisions/WD-2026-11-28-FULL-SCOPE-DISCOVERY.md
+  name: A1 IMPLEMENTATION — INCREMENT 0 WALKING SKELETON
+  authorization_ref: decisions/WD-2026-12-10-A1-IMPLEMENTATION.md
   ordered_actions:
-    - Map the full intended product scope before progressively deepening individual areas; keep analysis coverage separate from delivery prioritization.
-    - Continuously capture traceable drafts in private documentation, distinguishing approved knowledge, evidence, proposals, assumptions, and open decisions.
-    - Analyze shared and context-specific processes, relationships, rules, and information needs without selecting implementation technology.
-    - Audit the CLI's actual capability and draft a topic-context approach that distinguishes advisory context, validation, and enforcement; do not start new implementation.
-    - Update the repository issues and the organization Project with actual work status and evidence.
-    - Retain historical reconciliation separately without making unprovided local history a prerequisite for this authorized scope.
+    - Create isteshfaa-backend, isteshfaa-mobile and isteshfaa-web as private repositories.
+    - Build increment 0 following the isteshfaa-docs A1_DELIVERY_PLAN. It covers M01 Identity & Access, the M04 policy decision point and the M14·K shared kernel (audit, versioning, configuration registry and common task), together with tests and CI.
+    - Trace every change to FR and AC IDs. Open only draft PRs. Do not deploy, and use no real data and no real vendor credentials.
   prohibited_until_approved:
-    - Formal lifecycle transitions or phase-readiness assertions without the applicable recorded decision.
-    - Elevating new product knowledge from draft or provisional status without explicit approval.
-    - Product implementation or new tooling implementation under this analysis-only direction.
-    - Cleanup or alteration of preserved recovery evidence.
+    - Merging to main without the owner's instruction.
+    - Any deployment, any use of real patient data, and unlocking configuration safe-default flags.
+    - Real-world launch before the legal, clinical and readiness gates.
 
 next_action: "Implement A1 increment 0 (walking skeleton) under WD-2026-12-10-A1-IMPLEMENTATION; earlier: Execute the full-product analysis, continuous private capture, and tooling-audit scope recorded in decisions/WD-2026-11-28-FULL-SCOPE-DISCOVERY.md; retain the historical gap as nonblocking for this scope."
 
