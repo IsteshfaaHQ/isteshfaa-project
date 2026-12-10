@@ -86,7 +86,14 @@ The formal phase stays `product-definition` until METHODOLOGY_AUTHORITY defines 
 - **The stack for A1 is:**
   - **Backend:** Laravel (PHP) modular monolith on PostgreSQL. It serves the API and the provider and platform web operations.
   - **Person mobile app:** Flutter.
-  - **Web (clinic and platform operations):** a separate web client.
+  - **Web (clinic and platform operations):** a separate SPA in `isteshfaa-web`, which calls the Laravel API. The owner asked for "the best technology that fits the backend, as an SPA". On that delegation the choice is:
+    - Vue 3 with TypeScript, built with Vite;
+    - Quasar for the UI, because it has built-in RTL and Arabic support;
+    - Pinia for state, Vue Router for routing and vue-i18n for translation, with Arabic as the default language;
+    - Vitest for tests;
+    - authentication with Laravel Sanctum.
+
+    Inertia was considered and set aside, because it would require the web UI to live inside the backend repository.
 - **Repositories (one per layer, private, in IsteshfaaHQ):**
   - `isteshfaa-backend`
   - `isteshfaa-mobile`
