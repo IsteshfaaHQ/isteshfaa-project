@@ -217,11 +217,14 @@ foundation_baselines:
   b3: HUMAN_APPROVED_CANONICAL
 
 next_task:
-  name: A1 IMPLEMENTATION — INCREMENT 0 WALKING SKELETON
+  name: A1 IMPLEMENTATION — INCREMENTS 2–5
   authorization_ref: decisions/WD-2026-12-10-A1-IMPLEMENTATION.md
+  completed:
+    - Increment 0 (walking skeleton) is merged in isteshfaa-backend, isteshfaa-web and isteshfaa-mobile.
+    - Increment 1 (slices 1a–1f) is merged in isteshfaa-backend, isteshfaa-web and isteshfaa-mobile.
+    - The client gap fixes (isteshfaa-backend#7, IMPL-0018) are merged.
   ordered_actions:
-    - Create isteshfaa-backend, isteshfaa-mobile and isteshfaa-web as private repositories.
-    - Build increment 0 following the isteshfaa-docs A1_DELIVERY_PLAN. It covers M01 Identity & Access, the M04 policy decision point and the M14·K shared kernel (audit, versioning, configuration registry and common task), together with tests and CI.
+    - Build increments 2–5 following the isteshfaa-docs A1_DELIVERY_PLAN §4.2–4.5. Increment 2 covers Person control, representation and trust; increment 3 clinical continuity and communication; increment 4 assisted operations, scheduling, provider value and payment; increment 5 platform operations, localization, measures and limited-mode readiness.
     - Trace every change to FR and AC IDs. Open only draft PRs. Do not deploy, and use no real data and no real vendor credentials.
   prohibited_until_approved:
     - Merging to main without the owner's instruction.
