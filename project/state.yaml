@@ -1,14 +1,14 @@
 schema: isteshfaa.project-state/v1alpha1
 state_id: isteshfaa-project-state
 project: isteshfaa
-revision: 6
+revision: 7
 status: ACTIVE_FOUNDATION_NOT_READY
-updated_at: "2026-11-28"
+updated_at: "2026-12-10"
 
 updated_by:
   role: CONSTRUCTION_AGENT
   identity: unresolved
-  authority: EXPLICIT_CURRENT_USER_WORK_DIRECTION
+  authority: EXPLICIT_CURRENT_USER_ROLE_ASSIGNMENT
 
 methodology:
   id: product-engineering-methodology
@@ -61,10 +61,21 @@ historical_reconciliation:
 
 objective: Continue full-product discovery and analysis with continuous private documentation; audit existing tooling and draft its topic-context approach.
 
+authority_assignments:
+  record: decisions/RA-2026-12-10-OWNER-AUTHORITY-ROLES.md
+  effective_date: "2026-12-10"
+  PROJECT_AUTHORITY: "GitHub @abdo-taher (project owner)"
+  PRODUCT_AUTHORITY: "GitHub @abdo-taher (project owner)"
+  METHODOLOGY_AUTHORITY: unresolved
+  TECHNICAL_AUTHORITY: unresolved
+  KNOWLEDGE_MAINTAINER: unresolved
+  PROJECT_STATE_MAINTAINER: unresolved
+
 completed_decisions:
   - decisions/B1-AUTHORITY-BASELINE.md
   - decisions/B2-OWNERSHIP-BASELINE.md
   - decisions/B3-P0-FOUNDATION-BASELINE.md
+  - decisions/RA-2026-12-10-OWNER-AUTHORITY-ROLES.md
 
 construction:
   status: WAVES_1_TO_7_COMPLETE_WITH_BLOCKED_APPROVAL_GATES
@@ -176,7 +187,7 @@ risks:
       scope: pre-foundation-2026-08-14
 
 open_decisions:
-  - Assign concrete human identities to approved authority roles.
+  - Assign concrete human identities to the remaining authority roles (METHODOLOGY_AUTHORITY, TECHNICAL_AUTHORITY, KNOWLEDGE_MAINTAINER, PROJECT_STATE_MAINTAINER).
   - Approve or revise the Project Manifest.
   - Approve or revise the minimum methodology guidance and lifecycle contract.
   - Approve or revise the Isteshfaa lifecycle profile.
