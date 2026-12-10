@@ -1,8 +1,8 @@
 schema: isteshfaa.project-manifest/v1alpha1
 manifest_id: isteshfaa-project-manifest
-version: 0.1.0-p0
-status: PENDING_HUMAN_REVIEW
-updated_at: "2026-11-28"
+version: 0.2.0
+status: HUMAN_APPROVED
+updated_at: "2026-12-10"
 
 project:
   id: isteshfaa
@@ -22,6 +22,18 @@ repositories:
     role: tooling
     checkout: isteshfaa-cli
     remote: git@github.com:IsteshfaaHQ/isteshfaa-cli.git
+  - id: isteshfaa-backend
+    role: product_implementation_backend
+    checkout: isteshfaa-backend
+    remote: git@github.com:IsteshfaaHQ/isteshfaa-backend.git
+  - id: isteshfaa-mobile
+    role: product_implementation_mobile
+    checkout: isteshfaa-mobile
+    remote: git@github.com:IsteshfaaHQ/isteshfaa-mobile.git
+  - id: isteshfaa-web
+    role: product_implementation_web
+    checkout: isteshfaa-web
+    remote: git@github.com:IsteshfaaHQ/isteshfaa-web.git
 
 authorities:
   project_control: isteshfaa-project
@@ -51,16 +63,16 @@ artifacts:
 
 methodology:
   id: product-engineering-methodology
-  version: 0.1.0-p0
+  version: 0.2.0
   logical_owner: PRODUCT_ENGINEERING_METHODOLOGY
   contract:
     repository: isteshfaa-cli
     path: methodology/product-engineering/lifecycle-contract.yaml
-    revision: cce82c9ca49fed2a7d344d678cfd13eda20a2528
+    revision: ba61ea36056415c837969f6ad07b1089972d11ea
   normative_policy:
     repository: isteshfaa-cli
     path: methodology/product-engineering/normative-guidance.md
-    revision: cce82c9ca49fed2a7d344d678cfd13eda20a2528
+    revision: ba61ea36056415c837969f6ad07b1089972d11ea
   profile:
     repository: isteshfaa-project
     path: project/lifecycle-profile.yaml
@@ -85,5 +97,7 @@ recovery:
 
 approved_by:
   role: PROJECT_AUTHORITY
-  identity: unresolved
-  status: PENDING_HUMAN_REVIEW
+  identity: "GitHub @abdo-taher (project owner)"
+  status: HUMAN_APPROVED
+  date: "2026-12-10"
+  record: decisions/PD-2026-12-10-GATES-TRANSITIONS-AND-A1-IMPLEMENTATION.md
